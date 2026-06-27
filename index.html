@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KAMERA TUA — Studio Fotografi Film Analog</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- noise overlay -->
+  <div class="grain"></div>
+
+  <!-- progress strip -->
+  <div class="filmcounter" id="filmcounter">
+    <span id="frameNumber">00</span><span class="frameNumber-sep">/24</span>
+  </div>
+
+  <nav class="nav">
+    <div class="nav__mark">KAMERA&nbsp;TUA</div>
+    <div class="nav__links">
+      <a href="#karya">Karya</a>
+      <a href="#proses">Proses</a>
+      <a href="#kontak">Kontak</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero__sprockets hero__sprockets--top"></div>
+
+    <div class="hero__inner">
+      <p class="hero__exif">f/2.8 · 1/125s · ISO 400 · KODAK PORTRA</p>
+      <h1 class="hero__title">
+        <span class="line" data-line="1">Cahaya yang</span>
+        <span class="line" data-line="2">tidak bisa</span>
+        <span class="line" data-line="3">diulang.</span>
+      </h1>
+      <p class="hero__desc">
+        Studio fotografi film analog di Jakarta. Setiap bidikan dibatasi
+        24 frame — tanpa preview, tanpa hapus, tanpa pengulangan.
+      </p>
+      <a href="#karya" class="hero__cta">Lihat kontak sheet ↓</a>
+    </div>
+
+    <div class="hero__sprockets hero__sprockets--bottom"></div>
+  </header>
+
+  <!-- FILM STRIP MARQUEE -->
+  <section class="strip" aria-hidden="true">
+    <div class="strip__track">
+      <span>JAKARTA</span><span>•</span><span>NEGATIF C-41</span><span>•</span>
+      <span>KAMERA TUA</span><span>•</span><span>SEJAK 2018</span><span>•</span>
+      <span>JAKARTA</span><span>•</span><span>NEGATIF C-41</span><span>•</span>
+      <span>KAMERA TUA</span><span>•</span><span>SEJAK 2018</span><span>•</span>
+    </div>
+  </section>
+
+  <!-- KONTAK SHEET / KARYA -->
+  <section class="contact-sheet" id="karya">
+    <div class="section__head">
+      <span class="section__eyebrow">001 — Kontak Sheet</span>
+      <h2 class="section__title">Frame yang lolos seleksi</h2>
+    </div>
+
+    <div class="sheet">
+      <article class="frame reveal" style="--tone:#3b2a20;">
+        <div class="frame__photo frame__photo--a"></div>
+        <p class="frame__cap">Pasar pagi, Tebet — 07:42</p>
+      </article>
+      <article class="frame reveal" style="--tone:#21303a;">
+        <div class="frame__photo frame__photo--b"></div>
+        <p class="frame__cap">Hujan di halte, Senen</p>
+      </article>
+      <article class="frame reveal" style="--tone:#3a2e1f;">
+        <div class="frame__photo frame__photo--c"></div>
+        <p class="frame__cap">Potret, kamar tante Lis</p>
+      </article>
+      <article class="frame reveal" style="--tone:#272025;">
+        <div class="frame__photo frame__photo--d"></div>
+        <p class="frame__cap">Lampu jalan, Blok M malam</p>
+      </article>
+      <article class="frame reveal" style="--tone:#2c3327;">
+        <div class="frame__photo frame__photo--e"></div>
+        <p class="frame__cap">Sawah, perbatasan Bogor</p>
+      </article>
+      <article class="frame reveal" style="--tone:#332a1c;">
+        <div class="frame__photo frame__photo--f"></div>
+        <p class="frame__cap">Warung kopi, jam tutup</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- PROSES -->
+  <section class="proses" id="proses">
+    <div class="section__head">
+      <span class="section__eyebrow">002 — Kamar Gelap</span>
+      <h2 class="section__title">Dari rol ke cetak</h2>
+    </div>
+
+    <div class="proses__list">
+      <div class="proses__item reveal">
+        <span class="proses__suhu">38°C</span>
+        <div class="proses__text">
+          <h3>Develop</h3>
+          <p>Rol film direndam dalam developer C-41 selama 3,5 menit pada suhu konstan, mengubah bayangan laten menjadi negatif yang terlihat.</p>
+        </div>
+      </div>
+      <div class="proses__item reveal">
+        <span class="proses__suhu">20°C</span>
+        <div class="proses__text">
+          <h3>Fixer & Bilas</h3>
+          <p>Negatif dikunci agar tidak terus terekspos cahaya, lalu dibilas bersih dari sisa kimia sebelum dikeringkan di ruang bebas debu.</p>
+        </div>
+      </div>
+      <div class="proses__item reveal">
+        <span class="proses__suhu">—</span>
+        <div class="proses__text">
+          <h3>Pindai & Pilih</h3>
+          <p>Setiap frame dipindai dalam resolusi tinggi. Dari 24 bidikan, hanya yang benar-benar bicara yang lanjut ke meja cetak.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAK -->
+  <section class="kontak" id="kontak">
+    <div class="kontak__inner reveal">
+      <p class="section__eyebrow">003 — Pemotretan</p>
+      <h2 class="kontak__title">Rol terakhirmu<br>belum diisi.</h2>
+      <p class="kontak__desc">Sesi potret personal, dokumentasi acara, atau motret bareng — kabari kami sebelum rolnya kehabisan cahaya hari ini.</p>
+      <a href="mailto:halo@kameratua.studio" class="hero__cta hero__cta--light">halo@kameratua.studio</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span>© 2026 Kamera Tua Studio</span>
+    <span>Dicetak, bukan didigitalkan.</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
